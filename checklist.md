@@ -1,0 +1,6 @@
+- [x] Capteur de balles, une pince dédié pour les capter.
+- [x] Reconnaissance des robots, via les ArUco code.
+- [_] --> Distance minimale entre le robot et la balle.
+- [_] --> Angle de rotation vers la balle.
+- [ ] Puis, calculer un angle de rotation vers l'axe dirigeant vers la balle.
+- [ ] Suité à cette rotation, se déplacer (avec une grande vitesse) vers la balle.
